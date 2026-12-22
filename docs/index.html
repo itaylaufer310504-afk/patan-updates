@@ -4,23 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--
-    Taytu download page: static HTML/CSS, no tracking, no third-party requests.
-    On each new release update: the download href, visible version and size,
-    and the SHA-256 below.
-    Current file: Taytu-Setup-1.6.2.23.exe, 87,048,379 bytes (83 MiB)
-    SHA-256: 655dc7ac4395f964e0bd0b8bf64cd525639d44fc16470bbb967394a89f1e6cce
-
-    PREVIEW (17.12.2026), not published. Changes vs live main 36c2405:
-    - new logo (proposal-2-flat-mark) in header, hero, footer, favicons
-    - ecosystem branding: טייטו / טייטו - רכש / טייטו בוס / טייטו גזבר / טייטו מזכירה
-    - new "חיבורים" guide + security section
-    - download href, version, size and SHA-256 unchanged from live
+    Taytu 4-app suite download page (official checkpoint 22.12.2026).
+    Static HTML/CSS, no tracking, no third-party requests.
+    - Taytu-Setup-1.6.2.32.exe         (87,285,720 bytes) SHA-256: f1efd3c8aa9c707c03e01a94f0916756ef036831d9a4a81413fe38b5d236a4c1
+    - Taytu-Work-Setup-0.2.10.exe      (95,729,838 bytes) SHA-256: 754a1e811c88eb177abdc0e97dd45b9336c163c8ab6aefabde005c3cd830c54a
+    - Taytu-Inventory-Setup-0.2.11.exe (95,645,726 bytes) SHA-256: e2f5ba37b0d31bdce6c61b5c71cd0bef3174eb7328a47388ed872777703393ce
+    - Taytu-Peruk-Setup-0.2.3.exe      (95,697,542 bytes) SHA-256: 904405ecba0bdb4a332e0e9b84cf8e634ef2b20ea93a64bb501fedb7f09144b8
   -->
-  <title>טייטו · דף ההורדה</title>
-  <meta name="description" content="טייטו — מערכת לניהול מלאי, חשבוניות והכנסות לעסקים קטנים, עם בוטים עוזרים. מורידים למחשב, והנתונים נשארים אצלכם.">
+  <title>תייתו · דף ההורדה הרשמי</title>
+  <meta name="description" content="סדרת תוכנות תייתו לעסקים — רכש, ניהול עבודה ולקוחות, מלאי ופירוק. מורידים למחשב, מפעילים עם קוד רכישה, והנתונים נשארים אצלכם.">
   <meta name="theme-color" content="#f3efe6">
-  <meta property="og:title" content="טייטו · דף ההורדה">
-  <meta property="og:description" content="מערכת לניהול מלאי, חשבוניות והכנסות לעסקים קטנים. הנתונים נשארים אצלכם במחשב.">
+  <meta property="og:title" content="תייתו · דף ההורדה הרשמי">
+  <meta property="og:description" content="ארבע תוכנות שולחן העבודה של תייתו: רכש, ניהול עבודה ולקוחות, מלאי ופירוק. הנתונים נשארים אצלכם במחשב.">
   <meta property="og:locale" content="he_IL">
   <meta property="og:image" content="assets/taytu-logo-new.png">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -34,15 +29,15 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="#main">
-        <img class="brand-mark" src="assets/taytu-logo-new-256.png" width="42" height="42" alt="הלוגו של טייטו, פני חתול בירוק מרווה">
-        <span class="brand-name">טייטו</span>
+        <img class="brand-mark" src="assets/logo-purchases.png" width="42" height="42" alt="הסמל של תייתו">
+        <span class="brand-name">תייתו</span>
       </a>
       <nav class="nav" aria-label="ניווט בדף">
-        <a class="hide-narrow" href="#system">המערכת</a>
+        <a class="hide-narrow" href="#downloads">התוכנות</a>
         <a class="hide-narrow" href="#install">התקנה</a>
         <a class="hide-narrow" href="#activate">הפעלה</a>
-        <a class="hide-narrow" href="#connect">חיבורים</a>
-        <a class="btn-header" href="https://github.com/itaylaufer310504-afk/patan-updates/releases/latest/download/Taytu-Setup-1.6.2.23.exe">הורדה לווינדוס</a>
+        <a class="hide-narrow" href="#security">אבטחה</a>
+        <a class="btn-header" href="#downloads">הורדת סדרת תייתו</a>
       </nav>
     </div>
   </header>
@@ -51,308 +46,125 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">טייטו · מערכת לעסק קטן</p>
-          <h1>מלאי, חשבוניות והכנסות,<br>אצלכם במחשב</h1>
-          <p class="lede"><strong>טייטו - רכש</strong> היא התוכנה למחשב של מערכת טייטו: מנהלים מלאי, שומרים חשבוניות והכנסות, והכול נשאר אצלכם — לא אצלנו, ולא בענן של אף אחד. סביבה עובדים הבוטים <strong>טייטו גזבר</strong> ו<strong>טייטו מזכירה</strong>, בהובלת <strong>טייטו בוס</strong>.</p>
+          <p class="eyebrow">תייתו · נקודת עצירה מאושרת · 22.12.2026</p>
+          <h1>סדרת תייתו לעסק,<br>ישירות אצלכם במחשב</h1>
+          <p class="lede">ארבע תוכנות שולחן עבודה נקיות ומסונכרנות — <strong>תייתו — רכש</strong>, <strong>תייתו — ניהול עבודה ולקוחות</strong>, <strong>תייתו — מלאי</strong> ו<strong>תייתו — פירוק</strong>. כולן מתחילות נקיות ללא נתוני דמה, מוגנות בקוד רכישה, ושומרות את הנתונים רק אצלכם במחשב.</p>
           <div class="hero-cta">
-            <a class="btn-download" href="https://github.com/itaylaufer310504-afk/patan-updates/releases/latest/download/Taytu-Setup-1.6.2.23.exe">
+            <a class="btn-download" href="#downloads">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3v12"></path>
                 <path d="M7 11l5 5 5-5"></path>
                 <path d="M5 21h14"></path>
               </svg>
-              הורדת טייטו - רכש לווינדוס
+              בחרו תוכנה להורדה לווינדוס
             </a>
-            <p class="file-meta">גרסה מאושרת 1.6.2.23 · 83 מגה־בייט · קובץ התקנה לווינדוס</p>
-            <p class="update-note">כבר מותקנת אצלכם גרסה קודמת? אותו קובץ משמש גם לעדכון: מתקינים מעליה, והנתונים נשארים.</p>
+            <p class="file-meta">נקודת עצירה רשמית · 4 תוכנות מאושרות · התקנה נקייה לווינדוס 64 סיביות</p>
           </div>
         </div>
         <div class="hero-art hero-art-logo">
-          <img src="assets/taytu-logo-new.png" width="1024" height="1024" alt="הלוגו החדש של טייטו, פני חתול בירוק מרווה על רקע קרם">
+          <img src="assets/taytu-logo-new.png" width="1024" height="1024" alt="הלוגו של תייתו">
         </div>
       </div>
     </section>
 
-    <section class="section system" id="system" aria-labelledby="system-title">
+    <section class="section suite-section" id="downloads" aria-labelledby="downloads-title">
       <div class="wrap">
-        <h2 id="system-title">מערכת טייטו</h2>
-        <p class="section-intro">מערכת אחת, עם תוכנה למחשב ובוטים עוזרים. כל חלק עושה את שלו, וההחלטה תמיד אצלכם.</p>
-        <ul class="system-grid">
-          <li class="sys-card sys-main">
-            <span class="sys-tag">התוכנה למחשב</span>
-            <h3>טייטו - רכש</h3>
-            <p>מלאי, חשבוניות, הכנסות, פרויקטים וגיבוי. עובדת במחשב שלכם, גם בלי אינטרנט.</p>
+        <h2 id="downloads-title">הורדת ארבע התוכנות של סדרת תייתו</h2>
+        <p class="section-intro">כל תוכנה מותקנת בנפרד בווינדוס, מתחילה נקייה לחלוטין ודורשת קוד רכישה בהפעלה הראשונה.</p>
+
+        <ul class="suite-grid">
+          <li class="suite-card" style="--card-accent: #5e7f6b;">
+            <div class="suite-card-head">
+              <img class="suite-logo" src="assets/logo-purchases.png" width="52" height="52" alt="סמל תייתו — רכש">
+              <div>
+                <h3>תייתו — רכש</h3>
+                <div class="suite-ver">גרסה מאושרת 1.6.2.32 · 83.2 מגה־בייט</div>
+              </div>
+            </div>
+            <p class="suite-desc">ניהול רכש, חשבוניות ספקים, הכנסות, צ׳קים דחויים, עלויות פרויקטים וגיבוי מוצפן אצלכם במחשב.</p>
+            <a class="suite-btn" href="https://github.com/itaylaufer310504-afk/patan-updates/releases/download/checkpoint-2026-12-22/Taytu-Setup-1.6.2.32.exe">הורדת תייתו — רכש לווינדוס</a>
+            <p class="suite-meta">קובץ התקנה: Taytu-Setup-1.6.2.32.exe · כולל קוד רכישה</p>
           </li>
-          <li class="sys-card">
-            <span class="sys-tag">הבוט הראשי</span>
-            <h3>טייטו בוס</h3>
-            <p>נקודת הכניסה היומיומית. מעביר עבודה לטייטו גזבר ולטייטו מזכירה, ושולח את הדוח היומי.</p>
+
+          <li class="suite-card" style="--card-accent: #4f6d8a;">
+            <div class="suite-card-head">
+              <img class="suite-logo" src="assets/logo-work.png" width="52" height="52" alt="סמל תייתו — ניהול עבודה ולקוחות">
+              <div>
+                <h3>תייתו — ניהול עבודה ולקוחות</h3>
+                <div class="suite-ver">גרסה מאושרת 0.2.10 · 91.3 מגה־בייט</div>
+              </div>
+            </div>
+            <p class="suite-desc">טבלת לקוחות תפעולית, שיבוץ צוותים ויומן התקנות, ייבוא מאקסל וסנכרון נקי ללא נתוני מחיר.</p>
+            <a class="suite-btn" href="https://github.com/itaylaufer310504-afk/patan-updates/releases/download/checkpoint-2026-12-22/Taytu-Work-Setup-0.2.10.exe">הורדת תייתו — ניהול עבודה ולקוחות</a>
+            <p class="suite-meta">קובץ התקנה: Taytu-Work-Setup-0.2.10.exe · כולל קוד רכישה</p>
           </li>
-          <li class="sys-card">
-            <span class="sys-tag">כסף, חשבוניות ומלאי</span>
-            <h3>טייטו גזבר</h3>
-            <p>קורא וממיין חשבוניות, בודק סכומים ומכין הצעות למלאי. שום שינוי לא נשמר בלי האישור שלכם.</p>
+
+          <li class="suite-card" style="--card-accent: #b86b4b;">
+            <div class="suite-card-head">
+              <img class="suite-logo" src="assets/logo-inventory.png" width="52" height="52" alt="סמל תייתו — מלאי">
+              <div>
+                <h3>תייתו — מלאי</h3>
+                <div class="suite-ver">גרסה מאושרת 0.2.11 · 91.2 מגה־בייט</div>
+              </div>
+            </div>
+            <p class="suite-desc">ניהול מחסן פשוט, שריון פרזול לצוותים, מעקב מארזי זכוכית לעבודות והתראות חוסר — ללא נתוני כספים.</p>
+            <a class="suite-btn" href="https://github.com/itaylaufer310504-afk/patan-updates/releases/download/checkpoint-2026-12-22/Taytu-Inventory-Setup-0.2.11.exe">הורדת תייתו — מלאי לווינדוס</a>
+            <p class="suite-meta">קובץ התקנה: Taytu-Inventory-Setup-0.2.11.exe · כולל קוד רכישה</p>
           </li>
-          <li class="sys-card">
-            <span class="sys-tag">יומן, מייל והודעות</span>
-            <h3>טייטו מזכירה</h3>
-            <p>יומן, מייל, תזכורות וטיוטות הודעות ללקוחות. שולחת רק אחרי שאתם מאשרים.</p>
+
+          <li class="suite-card" style="--card-accent: #7a5c73;">
+            <div class="suite-card-head">
+              <img class="suite-logo" src="assets/logo-peruk.png" width="52" height="52" alt="סמל תייתו — פירוק">
+              <div>
+                <h3>תייתו — פירוק</h3>
+                <div class="suite-ver">גרסה מאושרת 0.2.3 · 91.3 מגה־בייט</div>
+              </div>
+            </div>
+            <p class="suite-desc">תיקי לקוח סופיים ומאושרים בלבד, צפייה בלשוניות מסמכים (תוכנית, מדידה, הצעה, שרטוט ייצור ופירוט להזמנה) ובועת אישור דו־כיוונית.</p>
+            <a class="suite-btn" href="https://github.com/itaylaufer310504-afk/patan-updates/releases/download/checkpoint-2026-12-22/Taytu-Peruk-Setup-0.2.3.exe">הורדת תייתו — פירוק לווינדוס</a>
+            <p class="suite-meta">קובץ התקנה: Taytu-Peruk-Setup-0.2.3.exe · כולל קוד רכישה</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="benefits" aria-label="מה יש בתוכנה">
+    <section class="section" id="install" aria-labelledby="install-title">
       <div class="wrap">
-        <ul class="benefit-grid">
-          <li class="benefit">
-            <div class="benefit-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 7h16v12H4z"></path>
-                <path d="M4 11h16"></path>
-                <path d="M8 7V5h8v2"></path>
-                <path d="M9 15h2"></path>
-              </svg>
-            </div>
-            <h2>מלאי ברור</h2>
-            <p>רואים מה יש במלאי, ומוסיפים או מוציאים בפשטות, בלי טבלאות מסובכות.</p>
-          </li>
-          <li class="benefit">
-            <div class="benefit-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 3h8l5 5v13H7z"></path>
-                <path d="M15 3v5h5"></path>
-                <path d="M10 13h6M10 17h4"></path>
-              </svg>
-            </div>
-            <h2>חשבוניות במקום אחד</h2>
-            <p>שומרים ומארגנים חשבוניות בתוכנה, כדי שלא יצטרכו לחפש בניירות.</p>
-          </li>
-          <li class="benefit">
-            <div class="benefit-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3l8 4v5c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V7z"></path>
-                <path d="M9.5 12.5l2 2 4-4"></path>
-              </svg>
-            </div>
-            <h2>גיבוי מוצפן</h2>
-            <p>הגיבוי מוגן בהצפנה. גם כשהוא עולה לגוגל דרייב, אי אפשר לקרוא אותו בלי הקוד שלכם.</p>
-          </li>
-          <li class="benefit">
-            <div class="benefit-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 10.5L12 4l8 6.5V20H4z"></path>
-                <path d="M10 20v-6h4v6"></path>
-              </svg>
-            </div>
-            <h2>הנתונים נשארים אצלכם</h2>
-            <p>כל המידע יושב במחשב שלכם. אנחנו לא רואים אותו, ולא שומרים אותו אצלנו.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="install">
-      <div class="wrap">
-        <h2>אם ווינדוס מציג אזהרה — זה צפוי</h2>
-        <p class="section-intro">אחרי ההורדה, ווינדוס עלול לעצור רגע ולהציג חלון שנראה קצת מפחיד. זה קורה לתוכנות חדשות שעוד אין להן תעודה בתשלום ממיקרוסופט. אפשר להמשיך בשלושה צעדים.</p>
-
-        <div class="why">
-          <p><strong>למה זה מופיע?</strong> לתוכנה עדיין אין תעודת חתימה בתשלום שווינדוס מכיר. זו לא אזהרה שהקובץ פגום או מסוכן — המערכת פשוט עדיין לא מזהה אותנו. כל גרסה חתומה אצלנו בחתימה דיגיטלית, ואפשר גם לבדוק את הקובץ לפי המפתח שבתחתית הדף.</p>
-        </div>
-
-        <ol class="steps">
-          <li class="step">
-            <div class="step-label">
-              <span class="num">1</span>
-              <h3>לחצו על «מידע נוסף»</h3>
-            </div>
-            <div class="dialog" aria-hidden="true">
-              <div class="dialog-bar"></div>
-              <div class="dialog-body">
-                <svg class="shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3l8 4v5c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V7z"></path>
-                  <path d="M12 9v3"></path>
-                  <circle cx="12" cy="15" r="0.8" fill="currentColor" stroke="none"></circle>
-                </svg>
-                <div>
-                  <h4>Windows הגן על המחשב שלך</h4>
-                  <div>Microsoft Defender SmartScreen מנע הפעלה של אפליקציה לא מזוהה.</div>
-                  <div class="app-row">יישום: <strong class="ltr" lang="en">Taytu Setup</strong><br>מפרסם: מפרסם לא ידוע</div>
-                </div>
-              </div>
-              <div class="dialog-actions">
-                <span class="linkish hi">מידע נוסף</span>
-                <span class="btn-fake">אל תפעיל</span>
-              </div>
-            </div>
-            <p>בחלון שנפתח, לחצו על «מידע נוסף». זה קישור קטן בצד, לא הכפתור הגדול.</p>
-          </li>
-          <li class="step">
-            <div class="step-label">
-              <span class="num">2</span>
-              <h3>לחצו על «הפעל בכל זאת»</h3>
-            </div>
-            <div class="dialog" aria-hidden="true">
-              <div class="dialog-bar"></div>
-              <div class="dialog-body">
-                <svg class="shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3l8 4v5c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V7z"></path>
-                  <path d="M12 9v3"></path>
-                  <circle cx="12" cy="15" r="0.8" fill="currentColor" stroke="none"></circle>
-                </svg>
-                <div>
-                  <h4>Windows הגן על המחשב שלך</h4>
-                  <div>Microsoft Defender SmartScreen מנע הפעלה של אפליקציה לא מזוהה.</div>
-                  <div class="app-row">יישום: <strong class="ltr" lang="en">Taytu Setup</strong><br>מפרסם: מפרסם לא ידוע</div>
-                </div>
-              </div>
-              <div class="dialog-actions">
-                <span class="btn-ghost hi">הפעל בכל זאת</span>
-                <span class="btn-fake">אל תפעיל</span>
-              </div>
-            </div>
-            <p>אחרי הלחיצה יופיע קישור נוסף: «הפעל בכל זאת». לחצו עליו כדי להמשיך.</p>
-          </li>
-          <li class="step">
-            <div class="step-label">
-              <span class="num">3</span>
-              <h3>המשיכו בהתקנה כרגיל</h3>
-            </div>
-            <div class="done-card" aria-hidden="true">
-              <img src="assets/taytu-logo-new-256.png" width="72" height="72" alt="">
-              <span>טייטו</span>
-            </div>
-            <p>תוכנית ההתקנה תיפתח. אחרי שהיא מסתיימת, טייטו - רכש תופיע בתפריט ובשולחן העבודה, עם החתול.</p>
-          </li>
-        </ol>
-        <p class="en-note">אם המחשב מוגדר לאנגלית, הכיתובים הם <span class="ltr" lang="en">More info → Run anyway</span>.</p>
-      </div>
-    </section>
-
-    <section class="section" id="activate">
-      <div class="wrap">
-        <h2>איך מפעילים את התוכנה</h2>
-        <p class="section-intro">בהפעלה הראשונה יש שני שלבים קצרים. בלי הרשמה באתר, ובלי חשבון ענן.</p>
-        <ol class="activate-list">
-          <li class="activate-card">
-            <span class="num">1</span>
-            <div>
-              <h3>קוד הפעלה</h3>
-              <p>מזינים את קוד ההפעלה האישי שקיבלתם. הקוד הזה שייך לכם, ומפעיל את התוכנה במחשב.</p>
-            </div>
-          </li>
-          <li class="activate-card">
-            <span class="num">2</span>
-            <div>
-              <h3>קוד סודי אישי</h3>
-              <p>בוחרים קוד סודי של 6 ספרות, שרק אתם יודעים, ושומרים את קוד השחזור שמקבלים. את הקוד הסודי מזינים בכל פעם שפותחים את טייטו - רכש, כדי לשמור על הפרטיות של העסק.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section connect" id="connect" aria-labelledby="connect-title">
-      <div class="wrap">
-        <h2 id="connect-title">החיבורים העיקריים</h2>
-        <p class="section-intro">אחרי ההתקנה וההפעלה, אלה החיבורים שמחברים את טייטו - רכש לענן ולבוטים. כל חיבור הוא רשות: התוכנה עובדת גם בלעדיו.</p>
-
-        <div class="guide-grid">
-          <article class="guide" id="cloud">
+        <h2 id="install-title">התקנה והפעלה</h2>
+        <div class="guides-grid">
+          <article class="guide">
             <div class="guide-head">
-              <div class="guide-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M7 18a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 8.5a4.25 4.25 0 0 1 .5 8.5"></path>
-                  <path d="M12 12v7"></path>
-                  <path d="M9.5 16.5L12 19l2.5-2.5"></path>
-                </svg>
-              </div>
-              <h3>גיבוי ענן בגוגל דרייב</h3>
+              <h3>התקנה בווינדוס</h3>
             </div>
-            <ol class="guide-steps">
-              <li>בהפעלה הראשונה, אחרי קוד ההפעלה והקוד האישי, מופיע המסך «חיבור לגוגל ולגיבוי בענן». אפשר גם להגיע אליו אחר כך דרך «הגדרות».</li>
-              <li>לוחצים «חיבור לגוגל». נפתח חלון של גוגל, ובו בוחרים את חשבון הגוגל של העסק ומאשרים. את הסיסמה ואת קוד האימות מקלידים רק אתם, בחלון של גוגל.</li>
-              <li>החיבור נותן לתוכנה גישה רק לקובצי הגיבוי שהיא עצמה יוצרת בדרייב שלכם, ולא לשאר הקבצים בחשבון.</li>
-              <li>לוחצים «גיבוי לענן» ובודקים שהגיבוי עלה. הגיבוי עולה מוצפן, ועותק מקומי נשמר ממילא במחשב.</li>
+            <ol class="guide-list">
+              <li>מורידים את קובצי ההתקנה הרצויים מתוך הרשימה למעלה.</li>
+              <li>לוחצים לחיצה כפולה על קובץ ההתקנה. אם מופיע מסך כחול של הגנת ווינדוס, לוחצים «מידע נוסף» ואז «הפעל בכל זאת».</li>
+              <li>בסיום ההתקנה תופיע כל תוכנה בשולחן העבודה ובתפריט ההתחלה עם הסמל שלה.</li>
             </ol>
-            <p class="guide-note">החיבור לא חובה. אם מדלגים, טייטו - רכש ממשיכה לעבוד כרגיל, והגיבוי לענן נשאר כבוי עד שתחברו.</p>
           </article>
 
-          <article class="guide" id="bots">
+          <article class="guide" id="activate">
             <div class="guide-head">
-              <div class="guide-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="4" y="7" width="16" height="12" rx="3"></rect>
-                  <path d="M12 7V4"></path>
-                  <circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"></circle>
-                  <circle cx="15" cy="13" r="1" fill="currentColor" stroke="none"></circle>
-                </svg>
-              </div>
-              <h3>חיבור הבוטים: טייטו גזבר וטייטו מזכירה</h3>
+              <h3>הפעלה עם קוד רכישה</h3>
             </div>
-            <ol class="guide-steps">
-              <li><strong>מתקינים את גרוק בוט</strong> במחשב, ונכנסים עם החשבון של בעל העסק. בתוכו פותחים את הבוטים טייטו בוס, טייטו גזבר וטייטו מזכירה, ומדביקים לכל אחד את ההנחיות שהכנו לו.</li>
-              <li><strong>מחברים את טייטו - רכש לגזבר:</strong> בהגדרות של התוכנה, בחלק של בוט הגזבר, ממלאים את «מזהה הבוט» ואת «כתובת ההשכמה» של טייטו גזבר, ולוחצים «שמירת חיבור».</li>
-              <li><strong>שולחים הודעה מהבועה:</strong> ליד כפתור «נעילה» יש בועה קטנה, «הודעה לבוט הגזבר». כותבים בה הודעה ולוחצים «שליחה». התשובה מגיעה בגרוק, לא בחלון של התוכנה.</li>
-              <li><strong>מאשרים שינויים:</strong> כל שינוי שטייטו גזבר מציע נעצר בחלון «בדיקה לפני שמירה». ברירת המחדל היא «ביטול»; «אישור» שומר, ו«עריכה» מאפשרת לתקן לפני השמירה.</li>
+            <ol class="guide-list">
+              <li>בהפעלה הראשונה של כל אחת מארבע התוכנות נפתח מסך «קוד רכישה».</li>
+              <li>מדביקים את קוד הרכישה הרציף (ללא רווחים) שקיבלתם, ולוחצים «הפעלה» / «הפעלת המערכת».</li>
+              <li>לאחר האימות המקומי התוכנה נפתחת נקייה ומוכנה לעבודה, והרישיון נשמר במחשב שלכם.</li>
             </ol>
-            <p class="guide-note">טייטו מזכירה עובדת בגרוק עם היומן, המייל וההודעות, ואינה כותבת לנתונים של טייטו - רכש.</p>
-          </article>
-
-          <article class="guide guide-next" id="bank">
-            <div class="guide-head">
-              <div class="guide-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 10l9-6 9 6"></path>
-                  <path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"></path>
-                  <path d="M3 20h18"></path>
-                </svg>
-              </div>
-              <h3>בנק ומערכת הנהלת חשבונות <span class="soon-badge">השלב הבא</span></h3>
-            </div>
-            <p>השלב הבא הוא סנכרון של חשבוניות, קבלות ותנועות בנק עם הבנק ועם מערכת הנהלת החשבונות של העסק, למשל רווחית או מורנינג. המטרה: להתאים בין מה שנכנס ומה שיצא בבנק לבין מה שרשום בטייטו - רכש, ולמצוא חוסרים או כפילויות.</p>
-            <ul class="guide-list">
-              <li>החיבור עוד לא פעיל בגרסה המאושרת, ויופעל רק אחרי בדיקה ואישור.</li>
-              <li>עד אז אפשר לעבוד עם קבצים שמייצאים מהבנק וממערכת החשבונות, ולייבא אותם לתוכנה.</li>
-              <li>גם אחרי החיבור, שום מסמך לא יוצא ושום נתון לא משתנה בלי האישור שלכם.</li>
-            </ul>
           </article>
 
           <article class="guide" id="security">
             <div class="guide-head">
-              <div class="guide-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3l8 4v5c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V7z"></path>
-                  <path d="M9.5 12.5l2 2 4-4"></path>
-                </svg>
-              </div>
               <h3>אבטחה ופרטיות</h3>
             </div>
             <ul class="guide-list">
-              <li><strong>הנתונים במחשב שלכם.</strong> התוכנה נעולה בקוד אישי, ושום דבר לא נשלח אלינו.</li>
-              <li><strong>גיבוי מוצפן.</strong> הגיבוי שעולה לגוגל דרייב מוצפן, ואי אפשר לקרוא אותו בלי הקוד שלכם.</li>
-              <li><strong>מצב פרטיות בגרוק.</strong> מומלץ להפעיל בחשבון הגרוק את מצב הפרטיות, כדי שהשיחות לא ישמשו לאימון כללי.</li>
-              <li><strong>אישור לכל שינוי.</strong> שום שינוי של בוט לא נשמר בלי אישור בחלון «בדיקה לפני שמירה».</li>
-              <li><strong>סיסמאות רק אצלכם.</strong> סיסמאות, קודי אימות ופרטי תשלום מקלידים רק אתם, ורק בחלון של השירות עצמו.</li>
-              <li><strong>בלי מעקב בדף הזה.</strong> דף ההורדה לא עוקב אחרי מבקרים ולא פונה לשירותים חיצוניים.</li>
+              <li><strong>הנתונים במחשב שלכם.</strong> כל ארבע התוכנות פועלות מקומית על המחשב שלכם בלבד.</li>
+              <li><strong>הפרדת מידע.</strong> נתוני מחירים ועלויות נשמרים ב«תייתו — רכש» ואינם זולגים למלאי או לעבודה ולקוחות.</li>
+              <li><strong>אישור לכל שינוי.</strong> שום הצעה של בוט לא נכנסת לתיק בלי אישור מפורש שלכם.</li>
+              <li><strong>בלי מעקב בדף הזה.</strong> דף ההורדה סטטי לחלוטין ואינו שולח נתונים לשום צד שלישי.</li>
             </ul>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="phone" aria-labelledby="phone-title">
-      <div class="wrap">
-        <div class="soon">
-          <div class="phone" aria-hidden="true">
-            <img src="assets/taytu-logo-new-256.png" width="128" height="128" alt="">
-          </div>
-          <div>
-            <span class="soon-badge">בקרוב</span>
-            <h2 id="phone-title">גם בטלפון</h2>
-            <p>אנחנו בונים אפליקציה לטלפון, כדי לנהל מלאי גם מחוץ למחשב. היא תופיע כאן כשתהיה מוכנה.</p>
-          </div>
         </div>
       </div>
     </section>
@@ -360,15 +172,27 @@
     <section class="section experts" id="checksum">
       <div class="wrap">
         <details>
-          <summary>למומחים: בדיקת הקובץ (SHA-256)</summary>
+          <summary>למומחים: אימות קובצי ההתקנה (SHA-256)</summary>
           <div class="experts-body">
-            <p>אפשר לוודא שהקובץ שהורדתם זהה לקובץ שחתמנו, בעזרת מפתח SHA-256 של גרסה 1.6.2.23:</p>
-            <div class="hash-row">
-              <pre class="hash" id="sha256">655dc7ac4395f964e0bd0b8bf64cd525639d44fc16470bbb967394a89f1e6cce</pre>
-              <button type="button" class="copy-btn" id="copy-hash" hidden>העתקה</button>
+            <p>אפשר לוודא שכל קובץ זהה לקובץ שנבנה בנקודת העצירה (22.12.2026):</p>
+            <div class="hash-list">
+              <div>
+                <div class="hash-item-label">תייתו — רכש 1.6.2.32 (Taytu-Setup-1.6.2.32.exe)</div>
+                <pre class="hash">f1efd3c8aa9c707c03e01a94f0916756ef036831d9a4a81413fe38b5d236a4c1</pre>
+              </div>
+              <div>
+                <div class="hash-item-label">תייתו — ניהול עבודה ולקוחות 0.2.10 (Taytu-Work-Setup-0.2.10.exe)</div>
+                <pre class="hash">754a1e811c88eb177abdc0e97dd45b9336c163c8ab6aefabde005c3cd830c54a</pre>
+              </div>
+              <div>
+                <div class="hash-item-label">תייתו — מלאי 0.2.11 (Taytu-Inventory-Setup-0.2.11.exe)</div>
+                <pre class="hash">e2f5ba37b0d31bdce6c61b5c71cd0bef3174eb7328a47388ed872777703393ce</pre>
+              </div>
+              <div>
+                <div class="hash-item-label">תייתו — פירוק 0.2.3 (Taytu-Peruk-Setup-0.2.3.exe)</div>
+                <pre class="hash">904405ecba0bdb4a332e0e9b84cf8e634ef2b20ea93a64bb501fedb7f09144b8</pre>
+              </div>
             </div>
-            <p style="margin-top:14px">בחלון הפקודות של ווינדוס (פאוורשל), מתוך התיקייה שבה נמצא הקובץ:</p>
-            <pre class="cmd">Get-FileHash -Algorithm SHA256 .\Taytu-Setup-1.6.2.23.exe</pre>
           </div>
         </details>
       </div>
@@ -379,36 +203,17 @@
     <div class="wrap">
       <div>
         <div class="foot-brand">
-          <img src="assets/taytu-logo-new-256.png" width="36" height="36" alt="">
-          טייטו
+          <img src="assets/logo-purchases.png" width="36" height="36" alt="">
+          תייתו
         </div>
         <p>הנתונים שלכם נשארים אצלכם.</p>
       </div>
-      <p>טייטו - רכש · מלאי, חשבוניות והכנסות · גרסה מאושרת 1.6.2.23 לווינדוס</p>
+      <p>סדרת תייתו · רכש 1.6.2.32 · ניהול עבודה 0.2.10 · מלאי 0.2.11 · פירוק 0.2.3</p>
     </div>
   </footer>
 
   <div class="mobile-bar">
-    <a class="btn-download" href="https://github.com/itaylaufer310504-afk/patan-updates/releases/latest/download/Taytu-Setup-1.6.2.23.exe">הורדה לווינדוס</a>
+    <a class="btn-download" href="#downloads">הורדת תוכנות תייתו</a>
   </div>
-
-  <script>
-    (function () {
-      var btn = document.getElementById("copy-hash");
-      var hash = document.getElementById("sha256");
-      if (!btn || !hash || !navigator.clipboard) return;
-      btn.hidden = false;
-      btn.addEventListener("click", function () {
-        navigator.clipboard.writeText(hash.textContent.trim()).then(function () {
-          btn.textContent = "הועתק";
-          btn.classList.add("copied");
-          window.setTimeout(function () {
-            btn.textContent = "העתקה";
-            btn.classList.remove("copied");
-          }, 2000);
-        });
-      });
-    })();
-  <\/script>
 </body>
 </html>
